@@ -5,21 +5,21 @@
 class Keel < Formula
   desc "Opinionated Go framework CLI for building structured services"
   homepage "https://keel-go.dev"
-  version "1.25.0"
+  version "1.26.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/slice-soft/keel/releases/download/v1.25.0/keel_darwin_amd64.tar.gz"
-      sha256 "d310c640ca15ba03ffcb826a61b1d5e08fc211a35ddb096dd8d2a6fa0ef474b8"
+      url "https://github.com/slice-soft/keel/releases/download/v1.26.0/keel_darwin_amd64.tar.gz"
+      sha256 "943143263efdd1b25fb0098208c83397117a86da124a9f6befac3be81d97f551"
 
       define_method(:install) do
         bin.install "keel"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/slice-soft/keel/releases/download/v1.25.0/keel_darwin_arm64.tar.gz"
-      sha256 "72f44fb9afa9dd7f2ffc3436cdcd47d54b19023320fb44efd0106d0b096af3aa"
+      url "https://github.com/slice-soft/keel/releases/download/v1.26.0/keel_darwin_arm64.tar.gz"
+      sha256 "24604a442aa846a47a162a3bcf7f91433e5b5223b23a837c8591bd0335e1475a"
 
       define_method(:install) do
         bin.install "keel"
@@ -29,15 +29,15 @@ class Keel < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/slice-soft/keel/releases/download/v1.25.0/keel_linux_amd64.tar.gz"
-      sha256 "2ddb8c2e2b3f87cba94079ad133a7b1e86268297fc51617ca44487dd4f806d6b"
+      url "https://github.com/slice-soft/keel/releases/download/v1.26.0/keel_linux_amd64.tar.gz"
+      sha256 "4a843458723ff82e38c051be8ec2620cf004f7c2e6b24b208070b8fac478cd35"
       define_method(:install) do
         bin.install "keel"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/slice-soft/keel/releases/download/v1.25.0/keel_linux_arm64.tar.gz"
-      sha256 "5e2b915dfb7ee62e1ff5c57f503254b9267422cbbf130b597310e358c36ff0d4"
+      url "https://github.com/slice-soft/keel/releases/download/v1.26.0/keel_linux_arm64.tar.gz"
+      sha256 "871105a9760f1733bc8e1254f5fddb97838e87c0f235ce9b0355fe2ad02a4d10"
       define_method(:install) do
         bin.install "keel"
       end
